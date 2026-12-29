@@ -1,0 +1,6 @@
+{
+  "name": "MikroTik Field Guide",
+  "description": "Comprehensive interactive handbook, script builders, CLI lab, and WinBox 4.1 reference for MikroTik RouterOS v7.25.2 and v7.24.8 LTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
